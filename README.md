@@ -5,7 +5,7 @@ This is my first Github please don't throw tomatoes at me
 <details>
 <summary>Info</summary>
 
-🦋 I go by Jasper or Carlo I don't really care
+🦋 I go by Jasper or Carlo
 
 🦋 Minor, though I prefer to stay 'ageless' for comfort (Older than 15)
 
