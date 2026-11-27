@@ -7,7 +7,7 @@ This is my first Github please don't throw tomatoes at me
 
 🦋 Minor, though I prefer to stay 'ageless' for comfort (Older than 15)
 
-🦋 I don't know what Romeo is to me Icl, if you consider it selfshipping then go ahead
+🦋 If you're ever talking to me and I suddenly stop I probably got nervous icl
 
 </details>
 <details>
