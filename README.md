@@ -21,6 +21,8 @@ This is my first Github please don't throw tomatoes at me
 
 🦋 Anti Xenogenders/Yumeshipping/Agere
 
+🦋 Other than that I block relatively freely
+
 </details>
 
 Blinkies and stuff
