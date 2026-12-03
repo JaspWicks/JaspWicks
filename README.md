@@ -3,7 +3,7 @@
 This is my first Github please don't throw tomatoes at me
 
 <details>
-<summary>Info/BYI</summary>
+<summary>Info/Byi</summary>
 
 🦋 I go by Jasper online
 
