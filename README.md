@@ -3,13 +3,13 @@
 This is my first Github please don't throw tomatoes at me
 
 <details>
-<summary>Info</summary>
+<summary>Info/BYI</summary>
 
-🦋 I go by Jasper or Carlo
-
-🦋 Minor, though I prefer to stay 'ageless' for comfort (Older than 15)
+🦋 I go by Jasper online
 
 🦋 If you're ever talking to me and I suddenly stop I probably got nervous icl
+
+🦋 I might get weirdly possessive over my comfort characters
 
 </details>
 <details>
